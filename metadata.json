@@ -1,0 +1,6 @@
+{
+  "name": "DukaanDhwani",
+  "description": "Local voice-first bookkeeping, Udhar Khata, Cash Khata, and inventory manager for small businesses and shopkeepers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

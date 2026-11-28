@@ -1,0 +1,19 @@
+services:
+  dukaandhwani:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dukaandhwani
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - WAKE_WORD=${WAKE_WORD:-DukaanDhwani}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - dukaandhwani_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  dukaandhwani_data:
